@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea House</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Tag -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row items-center gap-8">
+            <!-- Left Content -->
+            <div class="lg:w-1/2 space-y-6">
+                <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+                    It's good<br>tea time at The<br>Tea House
+                </h1>
+                <p class="text-red-500 text-sm">
+                    Tea and Botanical Solutions Supplier Give Optimum<br>
+                    Satisfaction To Your Taste Buds.
+                </p>
+                <button class="bg-red-500 hover:bg-red-600 text-white px-6 py-3 rounded-full flex items-center gap-2 transition-colors">
+                    Explore More
+                    <span class="bg-white text-red-500 rounded-full w-6 h-6 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </span>
+                </button>
+            </div>
+            
+            <!-- Right Content - Banner Image -->
+            <div class="lg:w-1/2 relative">
+                <img src="images/banner.png" alt="Tea Collection" class="w-full">
+                <!-- Trust Pilot Rating -->
+                <div class="absolute bottom-4 left-4 bg-white rounded-xl shadow-lg px-4 py-3 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-yellow-400" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                    <div>
+                        <p class="font-bold text-lg">5.00</p>
+                        <p class="text-xs text-gray-500">Trust Pilot Ratings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Featured Products</h2>
+            <p class="text-gray-500 text-sm max-w-2xl mx-auto">
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form,
+                by <span class="text-red-500">injected humour</span>, or randomised words which don't look even slightly believable.
+            </p>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <!-- Product 1 - Milk Tea -->
+            <div class="text-center">
+                <div class="mb-4">
+                    <img src="images/tea-1.png" alt="Milk Tea" class="w-full h-48 object-contain mx-auto">
+                </div>
+                <h3 class="font-bold text-lg text-gray-900 mb-2">Milk Tea</h3>
+                <p class="text-gray-400 text-sm">
+                    Creamer could be replaced<br>by fresh milk
+                </p>
+            </div>
+
+            <!-- Product 2 - Black Tea -->
+            <div class="text-center">
+                <div class="mb-4">
+                    <img src="images/tea-2.png" alt="Black Tea" class="w-full h-48 object-contain mx-auto">
+                </div>
+                <h3 class="font-bold text-lg text-gray-900 mb-2">Black Tea</h3>
+                <p class="text-gray-400 text-sm">
+                    Creamer could be replaced<br>by fresh milk
+                </p>
+            </div>
+
+            <!-- Product 3 - Lemon Tea -->
+            <div class="text-center">
+                <div class="mb-4">
+                    <img src="images/tea-3.png" alt="Lemon Tea" class="w-full h-48 object-contain mx-auto">
+                </div>
+                <h3 class="font-bold text-lg text-gray-900 mb-2">Lemon Tea</h3>
+                <p class="text-gray-400 text-sm">
+                    Creamer could be replaced<br>by fresh milk
+                </p>
+            </div>
+
+            <!-- Product 4 - Green Tea -->
+            <div class="text-center">
+                <div class="mb-4">
+                    <img src="images/tea-4.png" alt="Green Tea" class="w-full h-48 object-contain mx-auto">
+                </div>
+                <h3 class="font-bold text-lg text-green-500 mb-2">Green Tea</h3>
+                <p class="text-gray-400 text-sm">
+                    Creamer could be replaced<br>by fresh milk
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Great Tea, Freshly Presented Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+            <!-- Left - Image Grid -->
+            <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+                <!-- Top row -->
+                <div class="bg-gradient-to-br from-red-100 to-yellow-100 rounded-2xl p-4 h-40"></div>
+                <div class="rounded-2xl overflow-hidden">
+                    <img src="images/fresh-1.png" alt="Fresh Tea" class="w-full h-40 object-cover">
+                </div>
+                <!-- Middle row -->
+                <div class="rounded-2xl overflow-hidden">
+                    <img src="images/fresh-2.png" alt="Fresh Tea" class="w-full h-40 object-cover">
+                </div>
+                <div class="rounded-2xl overflow-hidden row-span-2">
+                    <img src="images/tea-1.png" alt="Fresh Tea" class="w-full h-full object-cover">
+                </div>
+                <!-- Bottom row -->
+                <div class="bg-gray-100 rounded-2xl p-4 h-32"></div>
+            </div>
+
+            <!-- Right - Content -->
+            <div class="lg:w-1/2 space-y-6">
+                <h2 class="text-4xl font-bold text-gray-900">Great Tea, Freshly Presented</h2>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    The meaning of gong cha is chinese is to provide the best tea to emperor from all possessions. It represents the highest quality and self expectation. Establishing in 2006, Gong cha had been deeply appreciated by its customs because of good words of mouth and unique customized service originated from Taiwan.
+                </p>
+                
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="font-bold text-gray-900 mb-1">Unique Taste</h3>
+                        <p class="text-gray-500 text-sm">
+                            A <span class="text-red-500">Unique and different style</span> from other teapots gives a luxurious and <span class="text-red-500">minimalist</span> impression.
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-bold text-gray-900 mb-1">Premium Quality</h3>
+                        <p class="text-gray-500 text-sm">
+                            Premium Quality that makes tea more elegant and more durable when you use it.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Our Super Clients Section -->
+    <section class="bg-gradient-to-r from-red-500 to-orange-400 py-20 px-6 relative overflow-hidden">
+        <!-- Background decorative circles -->
+        <div class="absolute top-16 left-48 w-40 h-40 bg-white/10 rounded-full"></div>
+        <div class="absolute bottom-20 left-80 w-24 h-24 bg-white/10 rounded-full"></div>
+        <div class="absolute top-32 right-16 w-20 h-20 bg-white/10 rounded-full"></div>
+        <div class="absolute bottom-10 right-40 w-32 h-32 bg-white/10 rounded-full"></div>
+        
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Left Content -->
+                <div class="lg:w-2/5 text-white">
+                    <h2 class="text-4xl font-bold mb-6">Meet Our Super Clients</h2>
+                    <p class="text-white/90 text-sm mb-8 leading-relaxed">
+                        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by <span class="underline">injected humour</span>, or randomised words which don't look even slightly believable.
+                    </p>
+                    <button class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 px-8 py-3 rounded-full font-semibold transition-colors">
+                        Show All
+                    </button>
+                </div>
+
+                <!-- Right - Testimonial Cards -->
+                <div class="lg:w-3/5 relative min-h-[380px]">
+                    
+                    <!-- Top Card (red/coral) with small avatar -->
+                    <div class="absolute top-0 right-8 w-80 bg-red-400/50 rounded-2xl p-6 pt-10">
+                        <!-- Small avatar on top-left of card -->
+                        <div class="absolute -top-6 -left-6 w-16 h-16 rounded-full border-4 border-red-300/50 overflow-hidden">
+                            <img src="images/client.png" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-white/90 text-sm leading-relaxed">
+                            We are providing the best and suitable home insurance services for the people who are interested to treatment.
+                        </p>
+                    </div>
+                    
+                    <!-- Main Client Image - positioned to left of white card -->
+                    <div class="absolute left-8 top-24 z-30">
+                        <div class="w-28 h-28 rounded-full border-4 border-white/40 overflow-hidden shadow-xl">
+                            <img src="images/client.png" alt="Client" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    
+                    <!-- Front Card (white) -->
+                    <div class="absolute top-16 left-32 w-[380px] bg-white rounded-2xl p-6 shadow-2xl z-20">
+                        <p class="text-gray-600 text-sm mb-6 leading-relaxed">
+                            We are providing the best and suitable home insurance services for the people who are interested to treatment.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="font-bold text-gray-900">Ilham Yuda</p>
+                                <p class="text-blue-400 text-sm">Businessman</p>
+                            </div>
+                            <div class="flex gap-1.5">
+                                <span class="w-2.5 h-2.5 bg-red-400 rounded-full"></span>
+                                <span class="w-2.5 h-2.5 bg-red-200 rounded-full"></span>
+                                <span class="w-2.5 h-2.5 bg-red-200 rounded-full"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Card (red/coral) -->
+                    <div class="absolute bottom-0 right-0 w-72 bg-red-400/60 rounded-2xl p-5 z-10">
+                        <p class="text-white/80 text-sm leading-relaxed">
+                            We are providing the best and suitable home insurance services for the people who are interested to treatment.
+                        </p>
+                        <div class="mt-3">
+                            <p class="font-semibold text-white/90">Ilham Yuda</p>
+                            <p class="text-white/60 text-sm">Designer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Events Section -->
+    <section class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">News & Events</h2>
+            <p class="text-gray-500 text-sm max-w-2xl mx-auto">
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form,
+                by <span class="text-red-500">injected humour</span>, or randomised words which don't look even slightly believable.
+            </p>
+        </div>
+
+        <!-- News Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- News Card 1 -->
+            <div class="bg-white rounded-2xl p-4 border border-gray-100">
+                <div class="rounded-xl overflow-hidden mb-4">
+                    <img src="images/news-1.png" alt="News" class="w-full h-40 object-cover">
+                </div>
+                <p class="text-gray-400 text-sm mb-2">Feb 05, 2027</p>
+                <h3 class="font-bold text-gray-900 mb-2">Collecting 8 points for discount</h3>
+                <p class="text-gray-500 text-sm mb-4">There are many variations of passages of Lorem Ipsum available.</p>
+                <a href="#" class="text-gray-900 font-semibold text-sm hover:text-red-500 transition-colors">Learn More</a>
+            </div>
+
+            <!-- News Card 2 -->
+            <div class="bg-white rounded-2xl p-4 border border-gray-100">
+                <div class="rounded-xl overflow-hidden mb-4">
+                    <img src="images/news-2.png" alt="News" class="w-full h-40 object-cover">
+                </div>
+                <p class="text-gray-400 text-sm mb-2">Feb 05, 2027</p>
+                <h3 class="font-bold text-gray-900 mb-2">Collecting 8 points for discount</h3>
+                <p class="text-gray-500 text-sm mb-4">There are many variations of passages of Lorem Ipsum available.</p>
+                <a href="#" class="text-gray-900 font-semibold text-sm hover:text-red-500 transition-colors">Learn More</a>
+            </div>
+
+            <!-- News Card 3 -->
+            <div class="bg-white rounded-2xl p-4 border border-gray-100">
+                <div class="rounded-xl overflow-hidden mb-4">
+                    <img src="images/news-3.png" alt="News" class="w-full h-40 object-cover">
+                </div>
+                <p class="text-gray-400 text-sm mb-2">Feb 05, 2027</p>
+                <h3 class="font-bold text-gray-900 mb-2">Collecting 8 points for discount</h3>
+                <p class="text-gray-500 text-sm mb-4">There are many variations of passages of Lorem Ipsum available.</p>
+                <a href="#" class="text-gray-900 font-semibold text-sm hover:text-red-500 transition-colors">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-gradient-to-r from-red-50 to-orange-50 pt-16 pb-8">
+        <div class="max-w-6xl mx-auto px-6">
+            <!-- Top Footer -->
+            <div class="flex flex-col md:flex-row items-center justify-between mb-12 pb-8 border-b border-gray-200">
+                <!-- Logo -->
+                <div class="mb-6 md:mb-0">
+                    <svg class="w-12 h-12 text-gray-800" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M4 6h16M4 12h16M4 18h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                
+                <!-- CTA -->
+                <div class="flex items-center gap-4">
+                    <span class="text-gray-600">Ready to get strated?</span>
+                    <button class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-full font-semibold transition-colors">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+
+            <!-- Footer Links -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">Home</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">About Us</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">Insurance</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Our Service -->
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Our Service</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">Life Insurance</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">Car Insurance</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">Health Insurance</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">House Insurance</a></li>
+                    </ul>
+                </div>
+
+                <!-- Help -->
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Help</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">FAQs</a></li>
+                        <li><a href="#" class="text-gray-500 hover:text-red-500 text-sm transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-4">Subscribe to our newsletter</h4>
+                    <div class="flex items-center gap-2">
+                        <input type="email" placeholder="Email address" class="flex-1 bg-transparent border-b border-gray-300 py-2 text-sm focus:outline-none focus:border-red-500">
+                        <button class="bg-red-500 hover:bg-red-600 text-white w-8 h-8 rounded-full flex items-center justify-center transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+                    <!-- Social Icons -->
+                    <div class="flex gap-4 mt-6">
+                        <a href="#" class="text-gray-600 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-600 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-600 hover:text-red-500 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-center pt-8 border-t border-gray-200">
+                <p class="text-gray-500 text-sm">© 2027 UIDesign.to - All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
